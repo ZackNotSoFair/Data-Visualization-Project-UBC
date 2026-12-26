@@ -1,3 +1,5 @@
 # Data-Visualization-Project-UBC
+
 "Do higher movie ratings guarantee higher revenue?"
-file:///C:/Users/zamra/Downloads/Group%20Presentation.index.html.html
+
+**[View Live Interactive Presentation](https://zacknotsofair.github.io/Data-Visualization-Project-UBC/)**
